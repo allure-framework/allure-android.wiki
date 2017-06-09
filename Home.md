@@ -7,4 +7,4 @@
 ## Features
 
 * [Steps](Steps)
-* [Soft Assertions](Soft_Assertions)
+* [Soft Assertions](Soft-Assertions)
