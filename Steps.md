@@ -2,7 +2,7 @@ Original [Steps](https://github.com/allure-framework/allure1/wiki/Steps) reworke
 * No more aspects required, `step` is an expression
 * Name required, but not limited with const value as in annotations
 
-You can use steps in DSL style anywhere in test method:
+You can use DSL-style steps anywhere in test method:
 ```kotlin
 @Test
 fun test() {
