@@ -1,6 +1,7 @@
 [Allure2](https://github.com/allure-framework/allure2) adapter for android
 
-## Install
+## Usage
+## Configure
 
 ### Gradle
 Add to: _app/build.gradle_
@@ -22,6 +23,8 @@ android {
 }
 
 ```
+
+
 ## Features
 
 * [Steps](Steps)
