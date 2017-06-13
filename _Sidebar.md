@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Usage](https://github.com/TinkoffCreditSystems/allure-android/wiki#usage)
+* [Usage](Usage)
   1. [Configure](Usage#configure)
   2. [Pull](Usage#pull)
   3. [Generate Report](Usage#generate-report)
