@@ -23,8 +23,10 @@ android {
 ```
 
 ### Pull
-Just use comandline tools from Android sdk
-`adb pull /sdcard/allure-results`
+Just use comandline tools from Android sdk:
+```shell 
+adb pull /sdcard/allure-results
+```
 
 ### Generate Report
 See [Allure Docs](https://docs.qameta.io/allure/2.0/#_reporting)
