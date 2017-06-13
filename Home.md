@@ -26,3 +26,4 @@ android {
 
 * [Steps](Steps)
 * [Soft Assertions](Soft-Assertions)
+* [Screenshots](Screenshots)
