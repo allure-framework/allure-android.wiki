@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Install](https://github.com/TinkoffCreditSystems/allure-android/wiki#install)
 * [Main Features](https://github.com/TinkoffCreditSystems/allure-android/wiki#features)
   * [Steps](Steps)
   * [Soft Assertions](Soft-Assertions)
