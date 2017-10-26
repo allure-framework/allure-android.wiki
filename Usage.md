@@ -16,7 +16,7 @@ dependencies {
 
 android {
     defaultConfig {
-        testInstrumentationRunner "ru.tinkoff.allure.android.AllureMultiDexRunner"
+        testInstrumentationRunner "ru.tinkoff.allure.android.AllureAndroidRunner"
     }
 }
 
