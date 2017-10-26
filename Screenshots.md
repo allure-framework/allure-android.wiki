@@ -5,7 +5,7 @@ Screenshot using UIautomator, appending it to step, it was executed in.
 ```kotlin
 @Test
 fun test() {
-    Screenshot.deviceScreenshot("screenshot_name")
+    deviceScreenshot("screenshot_name")
 }
 ```
 
@@ -14,8 +14,7 @@ You can use `FailshotRule` to capture a screenshot in case of `Throwable` during
 ```kotlin
 class MyTest {
 
-    @Rule
-    @JvmField
+    @get:Rule
     val failshot = FailshotRule()
 
     // ...
