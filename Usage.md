@@ -5,9 +5,9 @@ Add to: _app/build.gradle_
 apply plugin: 'kotlin-android'
 
 dependencies {
-    androidTestCompile "ru.tinkoff.allure:allure-android:2.3.0@aar"
-    androidTestCompile "ru.tinkoff.allure:allure-common:2.3.0"
-    androidTestCompile "ru.tinkoff.allure:allure-model:2.3.0"
+    androidTestCompile "ru.tinkoff.allure:allure-android:2.5.1@aar"
+    androidTestCompile "ru.tinkoff.allure:allure-common:2.5.1"
+    androidTestCompile "ru.tinkoff.allure:allure-model:2.5.1"
 
     androidTestCompile "org.jetbrains.kotlin:kotlin-stdlib:1.1.51"
     androidTestCompile "junit:junit:4.12"
